@@ -1,0 +1,38 @@
+# Build output
+target/
+*.class
+*.jar
+*.war
+
+# Generated log-analyzer outputs
+output/
+results/
+apm.json
+request.json
+application.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+nbproject/
+nb-configuration.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*~
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+dependency-reduced-pom.xml
